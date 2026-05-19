@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #0f172a;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Maxsus ranglar v4 da bunday yoziladi (ixtiyoriy) */
+@theme {
+  --color-pro-black: #111111;
+  --color-pro-blue: #0066FF;
+  --color-pro-gray: #F5F5F7;
+}
